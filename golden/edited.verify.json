@@ -1,0 +1,1 @@
+{"file":"edited.jsonl","ok":false,"entries":8,"signatures":3,"errors":1,"warnings":0,"head":"8:fbb569642ae48f17432b42aa39083127741df70d33346160297ef3c266f872b7","findings":[{"rule":"LED004","severity":"error","seq":3,"message":"hash does not match content"}]}

@@ -1,0 +1,10 @@
+/demo-out
+/ci-out
+/ledger
+/ledger.exe
+*.test
+*.test.exe
+*.wasm
+*.out
+*.swp
+.DS_Store
