@@ -1,5 +1,7 @@
 # audit-trail-ledger-go
 
+[![ci](https://github.com/andrew-myers-collab/audit-trail-ledger-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/audit-trail-ledger-go/actions/workflows/ci.yml)
+
 [![ci](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml)
 
 A Go port of the Rust project `audit-trail-ledger`, with the same rules, messages, and exit codes.
